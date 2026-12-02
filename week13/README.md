@@ -31,3 +31,7 @@ In my game, I designed a movable cigarette disposal device. The player takes on 
 Players need to pay attention to two important values: the pigeon's hunger level and the man's cigarette timer. The pigeon's hunger level constantly decreases, and players need to eat fries on the ground to stay alive. If the hunger level reaches zero, the game ends in failure.
 
 Players can use WASD or the arrow keys to control the pigeon's movement and hold the spacebar to push the cigarette disposal device. Players need to push the device next to the man before the cigarette timer runs out.
+
+## 05. Current Issues & Next Steps
+
+Due to the differences in screen resolution between Mac and PC, some UI elements appear much smaller on Mac, although they display correctly on PC. I will work on fixing this issue to ensure that the UI scales properly across different screen resolutions and devices.
