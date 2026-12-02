@@ -25,3 +25,9 @@ In my game, I designed a movable cigarette disposal device. The player takes on 
 <img src="media/bin.png" width="300">
 
 *The cigarette disposal device designed for the game.*
+
+## 04. Game Mechanics
+
+Players need to pay attention to two important values: the pigeon's hunger level and the man's cigarette timer. The pigeon's hunger level constantly decreases, and players need to eat fries on the ground to stay alive. If the hunger level reaches zero, the game ends in failure.
+
+Players can use WASD or the arrow keys to control the pigeon's movement and hold the spacebar to push the cigarette disposal device. Players need to push the device next to the man before the cigarette timer runs out.
