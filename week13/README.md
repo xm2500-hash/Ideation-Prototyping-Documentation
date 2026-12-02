@@ -5,3 +5,12 @@ During my previous field research in Dumbo, I noticed an interesting phenomenon.
 During my research, I interviewed a man who was feeling down. He told me that he rarely visited Dumbo and only came here to enjoy the scenery when he was in a bad mood. Smoking was one of his ways of relieving stress. He usually put his cigarettes out by stepping on them on the ground. He also had not noticed any designated cigarette disposal facilities nearby.
 
 Meanwhile, another passerby I interviewed mentioned the potential harm that cigarette butts could cause to pigeons and dogs.
+![Field Research in Dumbo](media/research.png)
+
+## 02. Game Concept & Inspiration
+
+Based on my previous field research, I wanted to create a small game with a pigeon as the main character. The player takes on the role of a pigeon living in Dumbo, trying to keep itself fed while dealing with the problem of a sad man littering cigarette butts.
+
+Part of my inspiration comes from *Five Nights at Freddy's*. I really like its game structure based on five nights, with challenges each night. Therefore, I also wanted to divide my game into five nights, each with different difficulty levels and tasks, while moving the story forward.
+
+I did not want this project to be purely a narrative game or simply a game focused on winning. So I combined the two, allowing players to learn about the harmful effects of cigarette butts and the pollution they cause through the story and small details in the game.
