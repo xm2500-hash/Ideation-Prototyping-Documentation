@@ -15,3 +15,13 @@ Part of my inspiration comes from *Five Nights at Freddy's*. I really like its g
 
 I did not want this project to be purely a narrative game or simply a game focused on winning. So I combined the two, allowing players to learn about the harmful effects of cigarette butts and the pollution they cause through the story and small details in the game.
 [Image Source: Steam](https://store.steampowered.com/app/319510/Five_Nights_at_Freddys/)
+
+## 03. Core Idea
+
+The most important element in the game is a device specifically designed for extinguishing cigarettes and collecting cigarette butts. I found that regular trash cans are not very convenient because smokers need to find a place to put out their cigarettes before throwing them away.
+
+In my game, I designed a movable cigarette disposal device. The player takes on the role of a pigeon and needs to push the device next to the man before he finishes smoking, allowing him to conveniently dispose of his cigarette butt.
+
+<img src="media/bin.png" width="300">
+
+*The cigarette disposal device designed for the game.*
