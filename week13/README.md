@@ -14,3 +14,4 @@ Based on my previous field research, I wanted to create a small game with a pige
 Part of my inspiration comes from *Five Nights at Freddy's*. I really like its game structure based on five nights, with challenges each night. Therefore, I also wanted to divide my game into five nights, each with different difficulty levels and tasks, while moving the story forward.
 
 I did not want this project to be purely a narrative game or simply a game focused on winning. So I combined the two, allowing players to learn about the harmful effects of cigarette butts and the pollution they cause through the story and small details in the game.
+[Image Source: Steam](https://store.steampowered.com/app/319510/Five_Nights_at_Freddys/)
